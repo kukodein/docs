@@ -6,7 +6,7 @@ local_backend: true
 
 backend:
   name: github
-  repo: your-username/your-docs-repo
+  repo: kukodein/docs
   branch: main
 
 media_folder: "public/images"
