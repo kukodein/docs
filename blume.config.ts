@@ -39,13 +39,18 @@ export default defineConfig({
     image: "/logo.svg",
     text: "Kukode Docs",
   },
-  github: {
-    owner: "kukodein",
-    repo: "docs",
-    branch: "main",
-  },
   deployment: {
     site: "https://docs.kukode.my.id",
+  },
+  lastModified: "git",
+  feedback: false,
+  footer: {
+    copyright: `© ${new Date().getFullYear()} Kukode.`,
+    links: [
+      { href: "/quickstart", label: "Quickstart" },
+      { href: "/configuration", label: "Configuration" },
+      { href: "/faq", label: "FAQ" },
+    ],
   },
   seo: {
     sitemap: false,
