@@ -1,0 +1,2309 @@
+{
+  "pageSize": {
+    "width": {
+      "magnitude": 9144000,
+      "unit": "EMU"
+    },
+    "height": {
+      "magnitude": 5143500,
+      "unit": "EMU"
+    }
+  },
+  "slides": [
+    {
+      "objectId": "p",
+      "pageElements": [
+        {
+          "objectId": "g290e7802a01_0_273",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 1.9371,
+            "scaleY": 0.2107,
+            "translateX": 1666350,
+            "translateY": 2255700,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "User Manual Polygon \u000bBlack Friday\n",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 32,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "placeholder": {
+              "type": "TITLE",
+              "parentObjectId": "g290e7802a01_0_95"
+            }
+          }
+        },
+        {
+          "objectId": "g290e7802a01_0_274",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 0.857,
+            "scaleY": 0.3186,
+            "translateX": 3286494.1375,
+            "translateY": 3635625,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "PREPARED BY\n",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "objectId": "g290e7802a01_0_275",
+          "size": {
+            "width": {
+              "magnitude": 59275,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 18200,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 21.3118,
+            "scaleY": 21.3118,
+            "translateX": 3886500.1750000003,
+            "translateY": 4071995.355,
+            "unit": "EMU"
+          },
+          "image": {
+            "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd2kOhovdtBOcz_nAPXfBx5F9B2rYS_7INKg-yvJSiUke4pT1aakJ7yXf6Ay2nq_BjmcSVXngY6ZpoAGndpnihS4HTwgajB8yXHQKO8udzQYfZoQ9xUVIj6DWWXmUU71ttjOQmYCnfbLXPe7gRVbQvS7hFUjPlvM9oZ3bZxhIY4pPb55gdo=s2048?key=GbtelJNOJarvLFKpFc6f7g"
+          }
+        },
+        {
+          "objectId": "g290e7802a01_0_276",
+          "size": {
+            "width": {
+              "magnitude": 42375,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 9600,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 54.6336,
+            "scaleY": 54.6354,
+            "translateX": 3414450.0175,
+            "translateY": 827650.2725000001,
+            "unit": "EMU"
+          },
+          "image": {
+            "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd30SxA4fqb9TU6ZtXVEq3Jq_QWlLExzYpFt-BeBahUL2RoPuSC6tDucsTKw8W9qF2dN_LJ9x_IaICR1b1LE13Ty14infWojgzofloogrRk3KB2tS3nDkpcyvk6Epsfd6ZORddzvKcdql6Gczb1VF1cktUUaVyTombH6p5r-GyvrrhJSn6A=s2048?key=GbtelJNOJarvLFKpFc6f7g"
+          }
+        }
+      ],
+      "slideProperties": {
+        "layoutObjectId": "g290e7802a01_0_83"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_190",
+      "pageElements": [
+        {
+          "objectId": "g290e7802a01_0_191",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 2.9482,
+            "scaleY": 0.1539,
+            "translateX": 202882.43,
+            "translateY": 131175,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Table of Content\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "placeholder": {
+              "type": "TITLE",
+              "parentObjectId": "g290e7802a01_0_222"
+            }
+          }
+        },
+        {
+          "objectId": "g290e7802a01_0_279",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 2.9482,
+            "scaleY": 0.3284,
+            "translateX": 202882.43,
+            "translateY": 696375,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Setup Halaman Black Friday",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 13,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 13,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Update Settingan Checkout Canada",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 13,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 13,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Update konten Info Support",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 13,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 13,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "objectId": "hc6d1d66986af564_1_1",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 0.0474,
+            "scaleY": 1.7145,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "RECTANGLE"
+          }
+        }
+      ],
+      "slideProperties": {
+        "layoutObjectId": "g290e7802a01_0_221"
+      }
+    },
+    {
+      "objectId": "h3670e047574ff131_1_8",
+      "pageElements": [
+        {
+          "objectId": "h3670e047574ff131_1_9",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 1.3484,
+            "scaleY": 0.1744,
+            "translateX": 265500,
+            "translateY": 2310150,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Setup Halaman Black Friday\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 22,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "placeholder": {
+              "type": "TITLE",
+              "parentObjectId": "g290e7802a01_0_235"
+            }
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_10",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 2.9482,
+            "scaleY": 0.1129,
+            "translateX": 149700,
+            "translateY": 696375,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX"
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_11",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 1.279,
+            "scaleY": 1.2317,
+            "translateX": 4939500,
+            "translateY": 724200,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Setup Halaman\n",
+                    "style": {}
+                  }
+                }
+              ]
+            },
+            "placeholder": {
+              "type": "BODY",
+              "parentObjectId": "g290e7802a01_0_237"
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "layoutObjectId": "g290e7802a01_0_232"
+      }
+    },
+    {
+      "objectId": "h3670e047574ff131_1_14",
+      "pageElements": [
+        {
+          "objectId": "h3670e047574ff131_1_15",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 2.9482,
+            "scaleY": 0.1539,
+            "translateX": 149700,
+            "translateY": 131175,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Setup Halaman Black Friday\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "placeholder": {
+              "type": "TITLE",
+              "parentObjectId": "g290e7802a01_0_222"
+            }
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_16",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 1.4741,
+            "scaleY": 0.1129,
+            "translateX": 149700,
+            "translateY": 696375,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": ".\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_17",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 0.0474,
+            "scaleY": 1.7145,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "RECTANGLE"
+          }
+        }
+      ],
+      "slideProperties": {
+        "layoutObjectId": "g290e7802a01_0_221"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_280",
+      "pageElements": [
+        {
+          "objectId": "g290e7802a01_0_281",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 1.3484,
+            "scaleY": 0.2873,
+            "translateX": 265500,
+            "translateY": 2310150,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Update Settingan Checkout Canada\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 22,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "placeholder": {
+              "type": "TITLE",
+              "parentObjectId": "g290e7802a01_0_235"
+            }
+          }
+        },
+        {
+          "objectId": "g290e7802a01_0_282",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 2.9482,
+            "scaleY": 0.1129,
+            "translateX": 149700,
+            "translateY": 696375,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX"
+          }
+        },
+        {
+          "objectId": "hc6d1d66986af564_1_3",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 1.279,
+            "scaleY": 1.2317,
+            "translateX": 4939500,
+            "translateY": 724200,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Update Checkout Option\n",
+                    "style": {}
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Update Shipping Method\n",
+                    "style": {}
+                  }
+                }
+              ]
+            },
+            "placeholder": {
+              "type": "BODY",
+              "parentObjectId": "g290e7802a01_0_237"
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "layoutObjectId": "g290e7802a01_0_232"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_316",
+      "pageElements": [
+        {
+          "objectId": "g290e7802a01_0_317",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 2.9482,
+            "scaleY": 0.1539,
+            "translateX": 149700,
+            "translateY": 131175,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Update Checkout Option\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "placeholder": {
+              "type": "TITLE",
+              "parentObjectId": "g290e7802a01_0_222"
+            }
+          }
+        },
+        {
+          "objectId": "g290e7802a01_0_318",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 1.4741,
+            "scaleY": 0.7371,
+            "translateX": 149700,
+            "translateY": 696375,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Untuk membuat halaman Checkout hanya menampilkan Opsi Home Delivery saja, berikut yang perlu dilakukan",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 3,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Di WP Admin, pastikan bahasa yang dipilih adalah ",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "Canada\n",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Buka menu ",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "Options > E-Commerce\n",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Di bagian E-Commerce, tab Store Delivery, OFF kan settingan:\u000b",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "Enable Store Delivery: No\n",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Di bagian E-Commerce, tab Store Click & Collect, OFF kan settingan:\u000b",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "Enable Click & Collect: No",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Klik tombol ",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "Update",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": " untuk menyimpan settingan\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "objectId": "hc6d1d66986af564_1_4",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 0.0474,
+            "scaleY": 1.7145,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "RECTANGLE"
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_0",
+          "size": {
+            "width": {
+              "magnitude": 35650,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 16600,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 95.7917,
+            "scaleY": 92.0723,
+            "translateX": 5050475,
+            "translateY": 1807561.0550000002,
+            "unit": "EMU"
+          },
+          "image": {
+            "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd0CuULlpIkxqf7rvxc4XvLxwdmiNNooiIXLfa5fl8y0PBFHKX-12rnMdBlLbzHSHahKbZxB-5IaxQFdkH_Rain7JimXKXENZbtrMCV4JF7Blll_OXJxHvWkbhSYh1NxV8qDPL8Z1m9sXUMiUyrI4WtBBZDVkpnVz18zmHLbBYsl4PvYC5k=s2048?key=GbtelJNOJarvLFKpFc6f7g"
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_21",
+          "size": {
+            "width": {
+              "magnitude": 28050,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 15250,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 121.746,
+            "scaleY": 105.4672,
+            "translateX": 5050475,
+            "translateY": 3383625,
+            "unit": "EMU"
+          },
+          "image": {
+            "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd20ujHlDxkGeqIhSdb1V07Qto1mJ6LBkFMjO0Gva9r44rt2B2IcckQFJeBkIUIS30pM3BNQqFS4Urtn4W7HL4jAB2E4oh9tlzNFJI65Gr9UOfEa1JLc3cY7wevlGGm1Vvj7dk-O0xpmFtPSXEOUR9UI3Wofy_XEGWaXYGWHYbB0QaoalbU=s2048?key=GbtelJNOJarvLFKpFc6f7g"
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_22",
+          "size": {
+            "width": {
+              "magnitude": 8225,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 2850,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 182.0789,
+            "scaleY": 182.0789,
+            "translateX": 7582350,
+            "translateY": 320100,
+            "unit": "EMU"
+          },
+          "image": {
+            "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd1_6upkaDoER896TXy-_-aATzAe_m2AbUkTeATTZOkj8Ax7vFOuVm1orgqcltI0YHm0G8ZivTBNwCuHzOhTx8SyvP7FCSBvG-ydf1_HWxHt5YYcZZEyzjsT7w6FWL3rJOBuIT4pbp5ixsTeQNwqtT6QSFOo4E7grBqts8-rITor_e9U=s2048?key=GbtelJNOJarvLFKpFc6f7g"
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_23",
+          "size": {
+            "width": {
+              "magnitude": 27425,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 8400,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 90.5141,
+            "scaleY": 171.4018,
+            "translateX": 5050474.955,
+            "translateY": 320100,
+            "unit": "EMU"
+          },
+          "image": {
+            "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd0ZymfOJ6fcCGkZV_Jgdw2VHO5UvWLgt_F1XKdEBuZjp9xsitthYoLwA9oAYfZSF39hyn0oawKyYYjQ8R31iV3MLTgXUGeY4GgeO7X5lr5lCIb9d5qTN302I3I5WrfZvVyF0eyjT6V0-6pN-VQ4gMbml_8oihecx-gY5-TmmrKF_Qzq4tQ=s2048?key=GbtelJNOJarvLFKpFc6f7g"
+          }
+        }
+      ],
+      "slideProperties": {
+        "layoutObjectId": "g290e7802a01_0_221"
+      }
+    },
+    {
+      "objectId": "h3670e047574ff131_1_24",
+      "pageElements": [
+        {
+          "objectId": "h3670e047574ff131_1_25",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 2.9482,
+            "scaleY": 0.1539,
+            "translateX": 149700,
+            "translateY": 131175,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Update Checkout Option\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "placeholder": {
+              "type": "TITLE",
+              "parentObjectId": "g290e7802a01_0_222"
+            }
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_26",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 1.3808,
+            "scaleY": 0.2736,
+            "translateX": 149700,
+            "translateY": 696375,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Hasil di halaman Checkout:\u000b",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "https://polygon-wp-2021.tongkolspace.com/ca/checkout/",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": " \n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Delivery Option hanya menampilkan versi Home Delivery saja\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_27",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 0.0474,
+            "scaleY": 1.7145,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "RECTANGLE"
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_35",
+          "size": {
+            "width": {
+              "magnitude": 35625,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 24775,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 129.7207,
+            "scaleY": 156.5015,
+            "translateX": 4406650.0125,
+            "translateY": 633087.5,
+            "unit": "EMU"
+          },
+          "image": {
+            "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd0ugDP3H_hS5u4xEIFDlelx1PnhzMQVzf90lQpVHubQjv2SZDrnnLnxZ65FaOF9fnwk8pY77m3v4clCmhRh5ieInL7D0rHkN7FMPDGFflrVHkCAR5y9x9-BRyLU21LVwQEFq3bc94SeafVKcfIEuWoNnk5fEnIMFR8SmaN8PYXlS1pzLMo=s2048?key=GbtelJNOJarvLFKpFc6f7g"
+          }
+        }
+      ],
+      "slideProperties": {
+        "layoutObjectId": "g290e7802a01_0_221"
+      }
+    },
+    {
+      "objectId": "h3670e047574ff131_1_1",
+      "pageElements": [
+        {
+          "objectId": "h3670e047574ff131_1_2",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 2.9482,
+            "scaleY": 0.1539,
+            "translateX": 149700,
+            "translateY": 131175,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Update Shipping Method\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "placeholder": {
+              "type": "TITLE",
+              "parentObjectId": "g290e7802a01_0_222"
+            }
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_4",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 0.0474,
+            "scaleY": 1.7145,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "RECTANGLE"
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_36",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 1.4741,
+            "scaleY": 0.7884,
+            "translateX": 149700,
+            "translateY": 696375,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Goals: Shipping Method dibuat menjadi Free Shipping semua untuk Canada.",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 3,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Di WP Admin, buka menu ",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "WooCommerce > Setting\n",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Di halaman WooCommerce Setting, klik tab ",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "Shipping\n",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Jika terdapat beberapa daftar Zone untuk Canada, maka update semua Zone menjadi ",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "Free Shipping",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": ".\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Edit Zone nya, tambahkan method ",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "Free Shipping ",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "(jika belum ada)\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Lalu ",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "OFF",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": " kan semua opsi Flat Rate\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Klik tombol ",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "Save Changes",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": " untuk menyimpan\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Hasil akhirnya semua Zone di Canada hanya aktif Free shipping\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_38",
+          "size": {
+            "width": {
+              "magnitude": 8750,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 2900,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 171.7286,
+            "scaleY": 171.7328,
+            "translateX": 4958818.93,
+            "translateY": 131175,
+            "unit": "EMU"
+          },
+          "image": {
+            "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd0ZG13gcqrWFemDA5N23y7np5wg9HP9cFRF5PqsX3NSkKf7l9ONDa04hcl9_-pQ5JCGdO15TZe-z6SxY5VVfRk78NJpmsc1XE2SkOS-ay4p5byWSdnXyYmwY3M4Fh3qVf6yJzsZzjfxOCXtehdiJP571SWy8bRSOYn3aoRYUtHtTzrHJl8=s2048?key=GbtelJNOJarvLFKpFc6f7g"
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_39",
+          "size": {
+            "width": {
+              "magnitude": 16700,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3925,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 127.6632,
+            "scaleY": 117.6306,
+            "translateX": 6514618.93,
+            "translateY": 131175,
+            "unit": "EMU"
+          },
+          "image": {
+            "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd3-zFnMDqLrWE1vfOhuZhnBQIwOmvnT04G27ZgjC7SGs7yKT3tDQ8vMGNLp3pL17Oo6a65YXCcaQH-yPmC8mHZUXodCCNfJA-lN2MmRX9MWISHMW0anwX2WSboc0DAamqp_kyNwyWZCSgXhg0X-I-gzXpX7WMZSdloCeL1Pwab6x2Rw68c=s2048?key=GbtelJNOJarvLFKpFc6f7g"
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_42",
+          "size": {
+            "width": {
+              "magnitude": 25350,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 11625,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 131.9093,
+            "scaleY": 105.5656,
+            "translateX": 4958818.93,
+            "translateY": 654966.3150000001,
+            "unit": "EMU"
+          },
+          "image": {
+            "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd3j9mychsQl6z4Y8MuZl7HVnPQVgXRAleDBhUzA5wvkqw712t7oo5t9nsbG49bRlM2qz1QdLwpAel5VvRcY_7DRRjemQIjG1HuvZoePIWBMdZ1gBwBbT814ZTxQltUzvvpcrEhAO1MnFzUS4ctPe6Pt3MRj8V6FKT1zFiu2eZbDFjIP09s=s2048?key=GbtelJNOJarvLFKpFc6f7g"
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_44",
+          "size": {
+            "width": {
+              "magnitude": 24925,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 8825,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 111.5637,
+            "scaleY": 111.5627,
+            "translateX": 4958818.93,
+            "translateY": 2831648.6825,
+            "unit": "EMU"
+          },
+          "image": {
+            "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd2SgH64Pmgu7iwRXXPwWWcDqvopu20NmMEWhkmXzxnV-OHSz5UNY90ZNyGwebUL9cqVeLcjSulFpZ0c6gOgSgzolcjHneswS4XHuftKGja6sBxXlWmJzREcRQ7rAGBUIIUkkVcck5G7rH-7Pb2R8cS_7KuCkkDu4voIUWx_ZTvjvJOI=s2048?key=GbtelJNOJarvLFKpFc6f7g"
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_1_45",
+          "size": {
+            "width": {
+              "magnitude": 23200,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 7750,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 135.0913,
+            "scaleY": 115.8645,
+            "translateX": 4958818.93,
+            "translateY": 1907932.6125,
+            "unit": "EMU"
+          },
+          "image": {
+            "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd2zkY_KeoXEPg3YnFRCSl3BJ7-ug-lnoZEG2klO7G4jzoEguRSRizUARv-O4hd6lro0in15We7eS9eoVsj2QhN0Ann6e2c2FzSUhbfmFzMsTGjqFWzcqnHpCcVRacBUc8Sg0JWRdJJ8UKDh9vAhb7e2TqLAOI251VOYIoJpz0_arCoB5SI=s2048?key=GbtelJNOJarvLFKpFc6f7g"
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_19_17",
+          "size": {
+            "width": {
+              "magnitude": 27300,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 8125,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 151.039,
+            "scaleY": 151.04,
+            "translateX": 4958809.0225,
+            "translateY": 3841975,
+            "unit": "EMU"
+          },
+          "image": {
+            "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd39dblI5_sythEs4l_fGe6uXolpTwsA42t0wOqaEtosEbbVtvAsp9jvCppvX2IecQ-Zjbt40OGMkMNj9T7dui1CJZz5y_lxJnNIVRdI0cFnajTh03O_P7wuFy8aAHY-y77t6MV_BvQ3fkHlgoPKxdV625ceCy-ed742XhvP-f97cVCfV7o=s2048?key=GbtelJNOJarvLFKpFc6f7g"
+          }
+        }
+      ],
+      "slideProperties": {
+        "layoutObjectId": "g290e7802a01_0_221"
+      }
+    },
+    {
+      "objectId": "h3670e047574ff131_19_0",
+      "pageElements": [
+        {
+          "objectId": "h3670e047574ff131_19_1",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 2.9482,
+            "scaleY": 0.1539,
+            "translateX": 149700,
+            "translateY": 131175,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Update Shipping Method\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "placeholder": {
+              "type": "TITLE",
+              "parentObjectId": "g290e7802a01_0_222"
+            }
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_19_2",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 0.0474,
+            "scaleY": 1.7145,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "RECTANGLE"
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_19_3",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 1.4142,
+            "scaleY": 0.6003,
+            "translateX": 149700,
+            "translateY": 696375,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Sample Product:\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "https://polygon-wp-2021.tongkolspace.com/ca/cascade-3/",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "https://polygon-wp-2021.tongkolspace.com/ca/non-essential-bike-part/",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": " \n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Hasil Checkout Bike & Parts: ",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "https://polygon-wp-2021.tongkolspace.com/ca/checkout/",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                },
+                {},
+                {
+                  "textRun": {
+                    "content": "Opsi Shipping hanya menampilkan free shipping saja, tidak ada opsi Regular Shipping\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 10,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "objectId": "h3670e047574ff131_19_13",
+          "size": {
+            "width": {
+              "magnitude": 28525,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 20875,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 158.8089,
+            "scaleY": 158.8095,
+            "translateX": 4514354.0125,
+            "translateY": 207475,
+            "unit": "EMU"
+          },
+          "image": {
+            "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd22igWAlvy66OY6BFMxH1yODHBCs-wWzWauYZcS6l_wwmTQ7meRIpdd3ics5xhIbu7wOZhtAPIi8Wn86ZQ5CfgprQJQyDTKICcjfM5Udm9V6ySx-gEWOj4XwqnJGVBqVhZgSJ2U2315gaYhS6KDHILqzoVtzdvzLnZJuPUGv5x55OYMCR4=s2048?key=GbtelJNOJarvLFKpFc6f7g"
+          }
+        }
+      ],
+      "slideProperties": {
+        "layoutObjectId": "g290e7802a01_0_221"
+      }
+    },
+    {
+      "objectId": "hc6d1d66986af564_1_5",
+      "pageElements": [
+        {
+          "objectId": "hc6d1d66986af564_1_6",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 1.3484,
+            "scaleY": 0.1744,
+            "translateX": 265500,
+            "translateY": 2310150,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Update konten Info Support\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 22,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "placeholder": {
+              "type": "TITLE",
+              "parentObjectId": "g290e7802a01_0_235"
+            }
+          }
+        },
+        {
+          "objectId": "hc6d1d66986af564_1_7",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 2.9482,
+            "scaleY": 0.1129,
+            "translateX": 149700,
+            "translateY": 696375,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX"
+          }
+        },
+        {
+          "objectId": "hc6d1d66986af564_1_8",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 1.279,
+            "scaleY": 1.2317,
+            "translateX": 4939500,
+            "translateY": 724200,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Update konten\n",
+                    "style": {}
+                  }
+                }
+              ]
+            },
+            "placeholder": {
+              "type": "BODY",
+              "parentObjectId": "g290e7802a01_0_237"
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "layoutObjectId": "g290e7802a01_0_232"
+      }
+    },
+    {
+      "objectId": "hc6d1d66986af564_1_11",
+      "pageElements": [
+        {
+          "objectId": "hc6d1d66986af564_1_12",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 2.9482,
+            "scaleY": 0.1539,
+            "translateX": 149700,
+            "translateY": 131175,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Brief\n",
+                    "style": {
+                      "bold": false,
+                      "fontSize": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "placeholder": {
+              "type": "TITLE",
+              "parentObjectId": "g290e7802a01_0_222"
+            }
+          }
+        },
+        {
+          "objectId": "hc6d1d66986af564_1_13",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 1.4324,
+            "scaleY": 0.118,
+            "translateX": 149700,
+            "translateY": 696375,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": ".\n",
+                    "style": {
+                      "bold": true,
+                      "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "objectId": "hc6d1d66986af564_1_16",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 0.0474,
+            "scaleY": 1.7145,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "RECTANGLE"
+          }
+        }
+      ],
+      "slideProperties": {
+        "layoutObjectId": "g290e7802a01_0_221"
+      }
+    }
+  ],
+  "title": "Manual Polygon Black Friday",
+  "layouts": [
+    {
+      "objectId": "p2",
+      "layoutProperties": {
+        "name": "TITLE"
+      }
+    },
+    {
+      "objectId": "p3",
+      "layoutProperties": {
+        "name": "SECTION_HEADER"
+      }
+    },
+    {
+      "objectId": "p4",
+      "layoutProperties": {
+        "name": "TITLE_AND_BODY"
+      }
+    },
+    {
+      "objectId": "p5",
+      "layoutProperties": {
+        "name": "TITLE_AND_TWO_COLUMNS"
+      }
+    },
+    {
+      "objectId": "p6",
+      "layoutProperties": {
+        "name": "TITLE_ONLY"
+      }
+    },
+    {
+      "objectId": "p7",
+      "layoutProperties": {
+        "name": "ONE_COLUMN_TEXT"
+      }
+    },
+    {
+      "objectId": "p8",
+      "layoutProperties": {
+        "name": "MAIN_POINT"
+      }
+    },
+    {
+      "objectId": "p9",
+      "layoutProperties": {
+        "name": "SECTION_TITLE_AND_DESCRIPTION"
+      }
+    },
+    {
+      "objectId": "p10",
+      "layoutProperties": {
+        "name": "CAPTION_ONLY"
+      }
+    },
+    {
+      "objectId": "p11",
+      "layoutProperties": {
+        "name": "BIG_NUMBER"
+      }
+    },
+    {
+      "objectId": "p12",
+      "layoutProperties": {
+        "name": "BLANK"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_83",
+      "layoutProperties": {
+        "name": "CUSTOM_13"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_201",
+      "layoutProperties": {
+        "name": "TITLE"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_206",
+      "layoutProperties": {
+        "name": "SECTION_HEADER"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_210",
+      "layoutProperties": {
+        "name": "TITLE_AND_BODY"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_215",
+      "layoutProperties": {
+        "name": "TITLE_AND_TWO_COLUMNS"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_221",
+      "layoutProperties": {
+        "name": "TITLE_ONLY"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_224",
+      "layoutProperties": {
+        "name": "ONE_COLUMN_TEXT"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_229",
+      "layoutProperties": {
+        "name": "MAIN_POINT"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_232",
+      "layoutProperties": {
+        "name": "SECTION_TITLE_AND_DESCRIPTION"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_239",
+      "layoutProperties": {
+        "name": "CAPTION_ONLY"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_242",
+      "layoutProperties": {
+        "name": "BIG_NUMBER"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_247",
+      "layoutProperties": {
+        "name": "BLANK"
+      }
+    },
+    {
+      "objectId": "g290e7802a01_0_249",
+      "layoutProperties": {
+        "name": "CUSTOM_13"
+      }
+    }
+  ],
+  "revisionId": "FlMOLtYdGA2V1A"
+}

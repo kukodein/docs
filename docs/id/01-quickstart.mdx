@@ -1,0 +1,90 @@
+---
+title: Panduan Cepat
+description: Pasang Blume, buat kerangka proyek baru, dan terbitkan halaman dokumentasi pertama Anda dalam hitungan menit — lalu kembangkan sesuai kebutuhan.
+sidebar:
+  label: Panduan Cepat
+  order: 1
+---
+
+Mulai dari folder kosong hingga situs dokumentasi yang berjalan hanya dalam beberapa perintah. Blume membutuhkan **Node.js 22.19 atau lebih baru** dan sebuah folder `docs/` berisi minimal satu file `.md` atau `.mdx` — tidak ada hal lain yang perlu disiapkan.
+
+## Instalasi dan menjalankan
+
+<Steps>
+  <Step title="Buat proyek baru">
+    `blume init` akan menanyakan beberapa hal — di mana proyek dibuat, nama situs dokumentasi Anda, template yang dipilih, serta lokasi konten — lalu membuat struktur minimum: folder konten, file konfigurasi, `package.json` dengan skrip `dev`, `build`, dan `doctor`, serta `.gitignore` agar `node_modules/`, `.blume/`, `dist/`, dan `.env.local` tidak ikut ter-commit.
+
+    ```package-install
+    npx blume init
+    ```
+
+    Tambahkan `--yes` untuk melewati pertanyaan dengan nilai bawaan, atau `--no-install` jika hanya ingin membuat file tanpa menginstal dependensi.
+
+    ```txt
+    docs/
+      index.mdx
+    .gitignore
+    blume.config.ts
+    package.json
+    ```
+
+  </Step>
+  <Step title="Jalankan dev server">
+    Dari direktori proyek, Blume menghasilkan runtime dan menyajikan dokumentasi Anda dengan *hot reload*.
+
+    ```package-install
+    npm run dev
+    ```
+
+  </Step>
+  <Step title="Build untuk produksi">
+    HTML statis akan ditulis ke `dist/`, lengkap dengan indeks pencarian lokal yang dibuat otomatis.
+
+    ```package-install
+    npm run build
+    ```
+
+  </Step>
+</Steps>
+
+Ingin menambahkan Blume ke proyek yang sudah memiliki `package.json`? Instal Blume secara manual (`npm install blume`), lalu tambahkan `"dev": "blume dev"` dan `"build": "blume build"` ke bagian `scripts`, atau jalankan langsung dengan `npx blume dev`.
+
+:::tip
+Blume bekerja dengan package manager apa pun (npm, pnpm, yarn, bun) dan tidak pernah mengharuskan Anda mengatur Astro atau Tailwind secara manual.
+:::
+
+## Tulis halaman pertama Anda
+
+Setiap halaman adalah file Markdown atau MDX dengan sedikit *frontmatter* — `title` dan `description` akan otomatis dirender sebagai judul dan pengantar halaman. Contoh untuk `docs/index.mdx`:
+
+```mdx docs/index.mdx lineNumbers
+---
+title: Pengantar
+description: Selamat datang di dokumentasi saya.
+---
+
+Selamat datang! Gunakan **Markdown** dan komponen bawaan — tanpa perlu import:
+
+:::note
+Blume menyediakan callout, card, tabs, steps, dan banyak lagi.
+:::
+```
+
+Simpan file tersebut, dan dev server akan langsung memuat ulang halaman. Navigasi, pencarian, dan metadata halaman otomatis diperbarui mengikuti file yang Anda tambahkan.
+
+## Langkah selanjutnya
+
+<CardGroup cols={2}>
+  <Card title="Konfigurasi" href="/id/configuration" icon="file">
+    Atur judul, tema, pencarian, dan deployment.
+  </Card>
+  <Card title="Komponen" href="/id/content/components" icon="folder">
+    Jelajahi pustaka komponen bawaan.
+  </Card>
+  <Card title="Discoverability" href="/id/discoverability" icon="lightbulb">
+    Terbitkan `llms.txt`, social cards, dan MCP server.
+  </Card>
+  <Card title="Deployment" href="/id/deployment" icon="rocket">
+    Publikasikan ke layanan static hosting mana pun.
+  </Card>
+</CardGroup>

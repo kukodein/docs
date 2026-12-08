@@ -1,0 +1,52 @@
+---
+title: Migrasi ke Blume
+description: Pindahkan situs dokumentasi dari Mintlify, Docusaurus, GitBook, MkDocs, ReadMe, atau lainnya ke Blume dengan satu perintah bersama Codex atau Claude Code.
+sidebar:
+  label: Migrasi ke Blume
+  order: 2.4
+---
+
+Memindahkan situs dokumentasi ke struktur Blume yang rapi membutuhkan keputusan yang tidak bisa dilakukan oleh sekadar *codemod*: struktur navigasi mana yang menjadi folder, komponen mana yang berubah menjadi directive, dan bagian mana yang tidak memiliki padanan di Blume. Karena itu, `blume migrate` menyerahkan pekerjaan ini kepada coding agent menggunakan panduan migrasi resmi Blume, sementara Anda meninjau setiap perubahannya.
+
+## Migrasi dengan satu perintah
+
+Jalankan dari root proyek dokumentasi yang ingin Anda migrasikan:
+
+```package-install
+npx blume migrate fumadocs --codex
+```
+
+Ganti `fumadocs` dengan framework asal Anda, dan ganti `--codex` dengan `--claude` untuk menggunakan Claude Code. Agent akan berjalan secara interaktif di terminal sehingga setiap perubahan melewati izin Anda terlebih dahulu. Karena proses ini berjalan langsung di tempat (*in place*), pastikan kondisi Git Anda bersih sebelum memulai agar seluruh hasil migrasi mudah ditinjau sebagai satu diff.
+
+## Sumber yang didukung
+
+Sebutkan nama framework asal Anda, atau biarkan kosong agar Blume mendeteksinya otomatis dari file proyek:
+
+| Sumber | Dideteksi dari |
+| --- | --- |
+| `mintlify` | `docs.json` atau `mint.json` |
+| `fumadocs` | `source.config.ts`, atau `fumadocs-core`, `fumadocs-ui`, `fumadocs-mdx` di `package.json` |
+| `docusaurus` | `docusaurus.config.*` |
+| `starlight` | `@astrojs/starlight` di `package.json` |
+| `nextra` | `nextra` di `package.json` |
+| `vitepress` | `.vitepress/config.*` atau `vitepress` di `package.json` |
+| `vuepress` | `.vuepress/config.*`, `vuepress.config.*`, atau `vuepress` di `package.json` |
+| `mkdocs` | `mkdocs.yml`, `mkdocs.yaml`, `zensical.toml`, atau `properdocs.yml` |
+| `mdbook` | `book.toml` |
+| `fern` | `fern/docs.yml` |
+| `gitbook` | `.gitbook.yaml`, `.gitbook.yml`, atau `gitbook-docs.yaml` |
+| `redocly` | `sidebars.yaml` atau `@redocly/realm` di `package.json` |
+| `readme` | `_order.yaml` di `docs/`, `reference/`, `recipes/`, atau `custom_pages/` |
+| `docsify` | `docsify-cli` atau `docsify` di `package.json` |
+| `jekyll` | `_config.yml` |
+
+## Apa yang dilakukan agent
+
+Agent mengikuti alur kerja migrasi hingga build berhasil:
+
+1. Menulis `blume.config.ts` dengan memetakan konfigurasi dari framework asal dan membiarkan sisanya memakai nilai bawaan Blume.
+2. Menata ulang konten menjadi [navigasi berbasis filesystem](/id/content/navigation), serta mengonversi file pengurutan folder (seperti `meta.json` atau `_meta`) menjadi `meta.ts`.
+3. Menulis ulang halaman: menyesuaikan frontmatter ke skema Blume, mengubah komponen callout ke [directive](/id/content/syntax), ikon ke Lucide, dan menyisipkan snippet.
+4. Menambahkan [redirect](/id/deployment#redirects) untuk setiap URL yang berubah agar tidak ada tautan yang rusak.
+5. Mengarahkan skrip `package.json` ke `blume dev` dan `blume build`, serta mengganti dependensi lama dengan `blume`.
+6. Menjalankan `blume build` dan `blume validate` hingga keduanya lolos tanpa error.

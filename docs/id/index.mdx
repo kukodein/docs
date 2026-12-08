@@ -1,0 +1,73 @@
+---
+title: Pengantar
+description: Blume adalah framework dokumentasi open-source berbasis Markdown di atas Astro dan Vite — cepat, siap untuk AI, dan zero-config hingga ke templatenya.
+sidebar:
+  label: Pengantar
+  order: 0
+---
+
+Taruh file Markdown atau MDX ke dalam folder, jalankan `blume dev`, dan dapatkan situs dokumentasi siap produksi — lengkap dengan navigasi, pencarian, tema, gambar Open Graph, dan pustaka komponen yang kaya — tanpa perlu menulis atau merawat boilerplate aplikasi.
+
+<CardGroup cols={2}>
+  <Card title="Panduan Cepat" href="/id/quickstart" icon="rocket">
+    Pasang Blume dan terbitkan halaman pertama Anda dalam hitungan menit.
+  </Card>
+  <Card title="Konfigurasi" href="/id/configuration" icon="file">
+    Atur judul, tema, pencarian, dan deployment.
+  </Card>
+</CardGroup>
+
+## Mengapa Blume dibuat
+
+Dokumentasi seharusnya cepat, siap untuk AI, dan *zero-config* — bahkan sampai tidak perlu mengelola template starter sama sekali. Sebagian alat dokumentasi memberi Anda seluruh codebase untuk dirawat sebelum Anda sempat menulis satu kata pun. Sebagian lainnya membungkus konten Anda dengan template, tetapi mengunci Anda pada layanan terkelola mereka.
+
+Blume mengambil yang terbaik dari kedua pendekatan tersebut. Framework itu sendiri adalah templatenya, sehingga satu-satunya hal yang perlu Anda sentuh hanyalah konten Anda. Ketika ingin melakukan kustomisasi, Anda bisa mulai dengan mengganti komponen bawaan, mengubah satu file konfigurasi, atau bahkan melakukan *eject* jika ingin memegang situs Astro-nya secara langsung. Halaman [FAQ](/id/faq) membahas perbandingannya dengan Mintlify, Fumadocs, dan lainnya.
+
+## Apa yang membuat Blume berbeda
+
+### Cepat secara bawaan
+
+Blume dibangun di atas Astro dan Vite dan merender HTML statis secara bawaan — cepat, mudah di-cache, dan hemat biaya hosting. Tema intinya tidak mengirimkan JS framework di sisi klien sehingga skor Core Web Vitals langsung bagus sejak awal. Proses startup dev dan *hot reload* terasa cepat seperti Vite, dan Anda hanya mengaktifkan fitur server saat benar-benar membutuhkannya.
+
+### Siap untuk AI sejak awal
+
+Setiap situs Blume ramah untuk mesin dan model AI. Blume otomatis menghasilkan [`llms.txt` dan `llms-full.txt`](/id/discoverability/llms-txt), menyajikan Markdown mentah di setiap halaman dengan menambahkan `.md` pada URL-nya, menyediakan [JSON API yang dideskripsikan dengan OpenAPI](/id/discoverability/json-api), serta memberi pembaca tombol **Copy as Markdown** dan **Open in chat** di setiap halaman. Anda juga bisa menambahkan **assistant** di dalam halaman atau meng-host [**MCP server**](/id/discoverability/mcp) agar coding agent seperti Claude Code dan Cursor dapat mencari dan membaca dokumentasi Anda secara langsung.
+
+### Zero configuration — termasuk templatenya
+
+Satu folder `docs/` sudah menjadi proyek yang utuh. Tidak ada starter yang perlu di-clone, tidak perlu setup Astro atau Tailwind manual, dan tidak ada template yang perlu dirawat. Navigasi dibentuk otomatis dari struktur file, [pencarian](/id/configuration/search) berjalan di mode dev maupun produksi tanpa layanan eksternal, dan theming cukup diatur dengan beberapa token.
+
+### Type-safe hingga ke inti
+
+File [`blume.config.ts`](/id/configuration) dan setiap [`meta.ts`](/id/content/meta) adalah TypeScript asli — divalidasi oleh skema dan ditulis menggunakan `defineConfig` serta `defineMeta`. Editor Anda akan memberikan autocomplete untuk setiap opsi dan menangkap typo atau nilai yang salah sebelum proses build dijalankan.
+
+## Semua sudah tersedia
+
+- **Komponen** — callout, card, steps, tabs, accordion, badge, file tree, dan tabel parameter, siap dipakai di MDX [tanpa perlu import](/id/content/components).
+- **Pencarian lokal** — Orama langsung berjalan di dev dan produksi; untuk situs besar, Pagefind tersedia cukup dengan satu adapter (`search: pagefind()`).
+- **AI** — [`llms.txt`, URL Markdown mentah, JSON API dengan deskripsi OpenAPI, Copy as Markdown, Open in chat, dan MCP server](/id/discoverability), ditambah opsi [assistant di halaman](/id/configuration/assistant).
+- **Navigasi** — otomatis dibentuk dari file, dan dapat disempurnakan dengan `meta.ts` atau konfigurasi.
+- **SEO** — metadata, gambar Open Graph, RSS feed, dan JSON-LD [sudah bawaan](/id/discoverability).
+- **Kustomisasi** — override komponen, React islands, halaman custom, token tema, dan registri komponen via `blume add`.
+- **Eject** — `blume eject` menghasilkan proyek Astro mandiri yang tetap menggunakan paket `blume`.
+
+## Cara kerjanya
+
+CLI Blume memindai konten Anda, membangun *content graph*, lalu menghasilkan proyek Astro tersembunyi di dalam `.blume/` untuk menjalankan dev dan build. Runtime yang dihasilkan tersebut adalah detail internal — Anda cukup menulis Markdown, dan Blume mengurus sisanya — sampai Anda memilih untuk melakukan eject.
+
+## Langkah selanjutnya
+
+<CardGroup cols={2}>
+  <Card title="Konfigurasi" href="/id/configuration" icon="file">
+    Atur judul, tema, pencarian, dan deployment.
+  </Card>
+  <Card title="Komponen" href="/id/content/components" icon="folder">
+    Jelajahi pustaka komponen bawaan.
+  </Card>
+  <Card title="Discoverability" href="/id/discoverability" icon="lightbulb">
+    Terbitkan `llms.txt`, social cards, dan MCP server.
+  </Card>
+  <Card title="CLI" href="/id/cli" icon="rocket">
+    Semua perintah dan flag `blume`.
+  </Card>
+</CardGroup>

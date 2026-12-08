@@ -1,0 +1,56 @@
+# Sveltia CMS configuration for Blume Docs
+# Local testing: click "Work with Local Repository" in the CMS login screen
+# (supported in Chromium-based browsers like Chrome/Edge) or run @sveltia/cms-proxy.
+# For production, replace `repo` below with your actual GitHub repository.
+local_backend: true
+
+backend:
+  name: github
+  repo: your-username/your-docs-repo
+  branch: main
+
+media_folder: "public/images"
+public_folder: "/images"
+
+collections:
+  - name: "docs"
+    label: "Documentation"
+    label_singular: "Doc Page"
+    folder: "docs"
+    create: true
+    extension: "mdx"
+    format: "frontmatter"
+    nested:
+      depth: 5
+      summary: "{{title}}"
+    meta:
+      path:
+        widget: "string"
+        label: "Path"
+        index_file: "index"
+    fields:
+      - label: "Title"
+        name: "title"
+        widget: "string"
+      - label: "Description"
+        name: "description"
+        widget: "text"
+        required: false
+      - label: "Sidebar"
+        name: "sidebar"
+        widget: "object"
+        required: false
+        collapsed: true
+        fields:
+          - label: "Label"
+            name: "label"
+            widget: "string"
+            required: false
+          - label: "Order"
+            name: "order"
+            widget: "number"
+            value_type: "int"
+            required: false
+      - label: "Body"
+        name: "body"
+        widget: "markdown"

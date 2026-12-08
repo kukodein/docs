@@ -1,0 +1,11 @@
+/* 1px gray bottom border on the navbar */
+[data-blume-header] {
+  border-bottom: 1px solid var(--blume-border);
+}
+
+/* 1px gray right border on the desktop sidebar */
+@media (min-width: 64rem) {
+  [data-blume-nav-drawer] {
+    border-inline-end: 1px solid var(--blume-border);
+  }
+}
