@@ -1,6 +1,6 @@
 # Kukode Docs
 
-Dokumentasi berbasis **Blume** (`useblume.dev`) dengan integrasi **Sveltia CMS** untuk pengelolaan konten Markdown/MDX melalui antarmuka web.
+Dokumentasi berbasis **Blume** (`useblume.dev`) dengan integrasi **Sveltia CMS** untuk pengelolaan konten Markdown/MDX melalui antarmuka web..
 
 ## Ringkasan Proyek
 
