@@ -51,6 +51,7 @@ export default defineConfig({
       { href: "/configuration", label: "Configuration" },
       { href: "/faq", label: "FAQ" },
     ],
+    socials: { x: "https://x.com/haydenbleasel" },
   },
   seo: {
     sitemap: false,
